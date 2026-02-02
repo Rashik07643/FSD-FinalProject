@@ -1,0 +1,268 @@
+* { 
+  box-sizing: border-box; 
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7fb;
+  color: #1f2937;
+  line-height: 1.4;
+}
+
+/* Page container */
+.wrap {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 22px 16px;
+}
+
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: #2563eb;
+  color: #fff;
+  font-size: 20px;
+}
+
+.brand-title {
+  font-weight: 800;
+  font-size: 18px;
+  margin-bottom: 2px;
+}
+
+.brand-sub {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* Login / Logout UI */
+.user-pill {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.user-name {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.user-role {
+  color: #6b7280;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+/* Logout button look */
+.pill-link {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #2563eb;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 13px;
+  transition: background 0.2s ease, transform 0.05s ease;
+}
+
+.pill-link:hover {
+  background: #1d4ed8;
+}
+
+.pill-link:active {
+  transform: translateY(1px);
+}
+
+/* Cards */
+.card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.06);
+}
+
+h1, h2, h3 {
+  margin: 0 0 12px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1px solid #2563eb;
+  background: #2563eb;
+  color: #fff;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 800;
+  transition: transform 0.06s ease, opacity 0.2s ease;
+}
+
+.btn:hover { opacity: 0.92; }
+.btn:active { transform: translateY(1px); }
+
+.btn-outline {
+  background: #fff;
+  color: #2563eb;
+}
+
+.btn-danger {
+  border-color: #dc2626;
+  background: #dc2626;
+}
+
+.link-btn {
+  margin-left: 6px;
+  text-decoration: none;
+  color: #2563eb;
+  font-weight: 800;
+}
+
+.link-btn:hover {
+  text-decoration: underline;
+}
+
+/* Form layout */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+label {
+  display: block;
+  font-weight: 800;
+  margin: 10px 0 6px;
+  font-size: 14px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  background: #fff;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #93c5fd;
+}
+
+textarea {
+  min-height: 95px;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 14px;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+}
+
+th, td {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 12px 10px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  background: #f9fafb;
+  font-weight: 900;
+}
+
+/* Messages */
+.msg-error {
+  background: #fee2e2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+  padding: 10px;
+  border-radius: 12px;
+  margin: 10px 0;
+}
+
+.msg-ok {
+  background: #dcfce7;
+  border: 1px solid #bbf7d0;
+  color: #166534;
+  padding: 10px;
+  border-radius: 12px;
+  margin: 10px 0;
+}
+
+/* Image thumb */
+img.thumb {
+  width: 90px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.muted {
+  color: #6b7280;
+}
+
+/* Footer */
+.site-footer {
+  margin-top: auto;
+  background: #fff;
+  border-top: 1px solid #e5e7eb;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 16px 0;
+}
+
+.footer-right { 
+  text-align: right; 
+}
+
+/* Mobile */
+@media (max-width: 760px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .grid { grid-template-columns: 1fr; }
+  img.thumb { width: 70px; }
+}
